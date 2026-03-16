@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INDIAN PREMIER LEAGUE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tournamentipl.css">
+</head>
+<body>
+
+    <div id="screen-tour-setup" class="screen hidden">
+        <h1 style="margin-bottom: 10px; letter-spacing: 2px; text-align:center; color: var(--ipl-gold);">SELECT YOUR FRANCHISE</h1>
+        <p style="color: var(--text-main); font-family: 'Orbitron'; margin-bottom: 20px;">IPL T20 TOURNAMENT</p>
+        <div class="glass-panel" style="width:90%; max-width:600px;">
+            <div class="teams-grid" id="tourTeamsGrid"></div>
+        </div>
+        <button class="cyber-btn" style="margin-top:20px; width:auto; padding:10px 30px;" onclick="window.location.href='index.html'">BACK TO MENU</button>
+    </div>
+
+    <div id="screen-tour-dashboard" class="hidden" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+        <div class="header-container">
+            <h1 style="color: var(--ipl-gold);">🏏 IPL FRANCHISE LEAGUE 🏏</h1>
+            <p style="color: var(--neon-blue); letter-spacing: 2px;">RACE TO THE PLAYOFFS (TOP 4 QUALIFY)</p>
+        </div>
+
+        <div class="dashboard-container">
+            <div class="points-table-panel glass-panel" style="flex: 1.2;">
+                <h2 style="color: var(--ipl-gold);">POINTS TABLE</h2>
+                <table class="pt-table" id="iplTable">
+                    <thead><tr><th>FRANCHISE</th><th>P</th><th>W</th><th>L</th><th>NRR</th><th>PTS</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <div class="match-hub-panel glass-panel" style="flex: 1;">
+                <h2 id="stageTitle">LEAGUE STAGE - ROUND 1</h2>
+                
+                <div class="next-match-card">
+                    <p style="color: var(--text-muted); font-family: 'Orbitron'; font-size: 0.8rem;">YOUR NEXT MATCH</p>
+                    <div class="vs-display">
+                        <span id="userTeamDisplay" class="team-name" style="color: var(--neon-blue);">MI</span>
+                        <span class="vs-circle">VS</span>
+                        <span id="oppTeamDisplay" class="team-name" style="color: var(--neon-red);">CSK</span>
+                    </div>
+                    <button class="cyber-btn" id="playMatchBtn" onclick="playTournamentMatch()">ENTER ARENA ➡️</button>
+                </div>
+
+                <div class="stats-container">
+                    <h3 style="color: var(--ipl-gold); text-align:center; font-family:'Orbitron'; margin-bottom:10px; font-size:1rem;">🏆 TOURNAMENT STATS 🏆</h3>
+                    <div class="stats-split">
+                        <div class="stat-box">
+                            <div class="stat-title" style="color: #ff9f43;">🟠 TOP SCORERS</div>
+                            <div id="topScorersList" class="stat-list"></div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-title" style="color: #a55eea;">🟣 TOP BOWLERS</div>
+                            <div id="topBowlersList" class="stat-list"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="cyber-btn" style="background: transparent; border: 1px solid #444; color: #888; margin-top:15px; font-size:0.9rem; padding:10px;" onclick="resetTournament()">ABORT SEASON</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="tournamentipl.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* --- FUTURISTIC NEON STYLES --- */
+:root {
+    --bg-color: #05050f;
+    --glass-bg: rgba(20, 22, 40, 0.6);
+    --glass-border: rgba(0, 240, 255, 0.2);
+    --neon-blue: #00f0ff;
+    --neon-purple: #b026ff;
+    --text-main: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color);
+    background-image: 
+        radial-gradient(circle at 15% 50%, rgba(0, 240, 255, 0.1), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(176, 38, 255, 0.1), transparent 25%);
+    color: var(--text-main);
+    font-family: 'Rajdhani', sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    user-select: none;
+}
+
+/* --- GLASS PANEL CONTAINER --- */
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 40px 30px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+.logo-symbol { 
+    font-size: 3rem; 
+    text-shadow: 0 0 20px var(--neon-blue); 
+    margin-bottom: 10px; 
+}
+
+h1 { 
+    font-family: 'Orbitron', sans-serif; 
+    margin-top: 0; 
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    color: var(--text-main);
+    text-shadow: 0 0 10px var(--neon-blue);
+    margin-bottom: 30px;
+}
+
+/* --- MAIN MENU BUTTONS --- */
+.menu-btn-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-btn {
+    background: linear-gradient(45deg, rgba(0, 240, 255, 0.05), rgba(176, 38, 255, 0.05));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--text-main);
+    padding: 18px;
+    border-radius: 12px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    width: 100%;
+}
+
+.menu-btn:hover {
+    background: linear-gradient(45deg, rgba(0, 240, 255, 0.2), rgba(176, 38, 255, 0.2));
+    border-color: var(--neon-blue);
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+.menu-btn:active {
+    transform: scale(0.98);
+}
+
+/* Color accents for different buttons */
+.btn-quick { border-left: 4px solid var(--neon-blue); }
+.btn-t20 { border-left: 4px solid #f1c40f; }
+.btn-odi { border-left: 4px solid var(--neon-purple); }
+.btn-ipl { border-left: 4px solid #e74c3c; }
+.btn-stats { border-left: 4px solid #39ff14; }

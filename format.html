@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Format - Cricket Clash</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="format.css">
+</head>
+<body>
+
+    <div class="glass-panel">
+        <h1>QUICK MATCH</h1>
+        <div class="subtitle">Match Settings</div>
+
+        <div class="section-label">SELECT FORMAT</div>
+        <div class="format-container">
+            <button class="btn-format active" id="btn-t20" onclick="selectFormat('T20')">T20</button>
+            <button class="btn-format" id="btn-odi" onclick="selectFormat('ODI')">ODI</button>
+        </div>
+
+        <div class="section-label">SELECT DIFFICULTY</div>
+        <div class="diff-container">
+            <button class="btn-diff easy" id="btn-easy" onclick="selectDifficulty('EASY')">EASY</button>
+            <button class="btn-diff normal active" id="btn-normal" onclick="selectDifficulty('NORMAL')">NORMAL</button>
+            <button class="btn-diff hard" id="btn-hard" onclick="selectDifficulty('HARD')">HARD</button>
+        </div>
+
+        <button class="btn-next" onclick="proceedToNextPage()">PROCEED ➡️</button>
+    </div>
+
+    <script src="format.js"></script>
+</body>
+</html>

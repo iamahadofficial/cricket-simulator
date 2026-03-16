@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T20 WORLD CUP 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tournament.css">
+    <style>
+        /* Extra styles for team selection */
+        .teams-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 15px; }
+        .team-btn { background: rgba(255,255,255,0.05); border: 1px solid var(--neon-blue); padding: 20px 10px; border-radius: 12px; cursor: pointer; text-align: center; font-family: 'Orbitron'; font-weight: bold; font-size: 1.2rem; transition: 0.3s; }
+        .team-btn:hover { background: var(--neon-blue); color: #000; box-shadow: 0 0 15px var(--neon-blue); transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <div id="screen-tour-setup" class="screen hidden">
+        <h1 style="margin-bottom: 10px; letter-spacing: 2px; text-align:center;">SELECT YOUR NATION</h1>
+        <p style="color: var(--neon-purple); font-family: 'Orbitron'; margin-bottom: 20px;">T20 WORLD CUP 2026</p>
+        <div class="glass-panel" style="width:90%; max-width:500px;">
+            <div class="teams-grid" id="tourTeamsGrid"></div>
+        </div>
+        <button class="cyber-btn" style="margin-top:20px; width:auto; padding:10px 30px;" onclick="window.location.href='index.html'">BACK TO MENU</button>
+    </div>
+
+    <div id="screen-tour-dashboard" class="hidden" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+        <div class="header-container">
+            <h1>🏆 T20 WORLD CUP 2026 🏆</h1>
+            <p style="color: var(--neon-blue); letter-spacing: 2px;">INDIA & SRI LANKA</p>
+        </div>
+
+        <div class="dashboard-container">
+            <div class="points-table-panel glass-panel">
+                <h2>POINTS TABLE</h2>
+                <h3 style="color:var(--neon-purple); margin-top:20px;">GROUP A</h3>
+                <table class="pt-table" id="groupATable">
+                    <thead><tr><th>TEAM</th><th>P</th><th>W</th><th>L</th><th>PTS</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+
+                <h3 style="color:var(--neon-purple); margin-top:20px;">GROUP B</h3>
+                <table class="pt-table" id="groupBTable">
+                    <thead><tr><th>TEAM</th><th>P</th><th>W</th><th>L</th><th>PTS</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <div class="match-hub-panel glass-panel">
+                <h2 id="stageTitle">GROUP STAGE - MATCH 1</h2>
+                
+                <div class="next-match-card">
+                    <p style="color: var(--text-muted); font-family: 'Orbitron'; font-size: 0.8rem;">YOUR NEXT MATCH</p>
+                    <div class="vs-display">
+                        <span id="userTeamDisplay" class="team-name" style="color: var(--neon-blue);">IND</span>
+                        <span class="vs-circle">VS</span>
+                        <span id="oppTeamDisplay" class="team-name" style="color: var(--neon-red);">AUS</span>
+                    </div>
+                    <button class="cyber-btn" id="playMatchBtn" onclick="playTournamentMatch()">ENTER ARENA ➡️</button>
+                </div>
+
+                <div class="ai-matches-box" id="aiMatchesLog">
+                    <p style="color:var(--text-muted); font-size:0.9rem; text-align:center;">Other matches will be simulated automatically.</p>
+                </div>
+                
+                <button class="cyber-btn" style="background: transparent; border: 1px solid #444; color: #888; margin-top:15px;" onclick="resetTournament()">ABORT TOURNAMENT</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="tournament.js"></script>
+</body>
+</html>

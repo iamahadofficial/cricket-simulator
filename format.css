@@ -1,0 +1,150 @@
+/* --- FUTURISTIC NEON STYLES --- */
+:root {
+    --bg-color: #05050f;
+    --glass-bg: rgba(20, 22, 40, 0.6);
+    --glass-border: rgba(0, 240, 255, 0.2);
+    --neon-blue: #00f0ff;
+    --neon-purple: #b026ff;
+    --neon-green: #39ff14;
+    --neon-red: #ff3366;
+    --text-main: #ffffff;
+    --text-muted: #8b9bb4;
+}
+
+body {
+    background-color: var(--bg-color);
+    background-image: 
+        radial-gradient(circle at 15% 50%, rgba(0, 240, 255, 0.1), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(176, 38, 255, 0.1), transparent 25%);
+    color: var(--text-main);
+    font-family: 'Rajdhani', sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    user-select: none;
+}
+
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 40px 30px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+h1 { 
+    font-family: 'Orbitron', sans-serif; 
+    margin-top: 0; 
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    color: var(--text-main);
+    text-shadow: 0 0 10px var(--neon-blue);
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.section-label {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.8rem;
+    color: var(--neon-purple);
+    text-align: left;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* --- BIG BUTTONS (FORMAT) --- */
+.format-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.btn-format {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.03);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    color: var(--text-main);
+    padding: 30px 10px;
+    border-radius: 15px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-format:hover { 
+    background: rgba(0, 240, 255, 0.1); 
+    border-color: rgba(0, 240, 255, 0.5); 
+}
+
+.btn-format.active {
+    background: rgba(0, 240, 255, 0.15);
+    border-color: var(--neon-blue);
+    color: var(--neon-blue);
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.3), inset 0 0 10px rgba(0, 240, 255, 0.2);
+    transform: scale(1.05);
+}
+
+/* --- SMALL BUTTONS (DIFFICULTY) --- */
+.diff-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.btn-diff {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--text-main);
+    padding: 15px 5px;
+    border-radius: 10px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-diff.easy.active { border-color: var(--neon-green); color: var(--neon-green); background: rgba(57, 255, 20, 0.1); box-shadow: 0 0 15px rgba(57, 255, 20, 0.3); }
+.btn-diff.normal.active { border-color: var(--neon-blue); color: var(--neon-blue); background: rgba(0, 240, 255, 0.1); box-shadow: 0 0 15px rgba(0, 240, 255, 0.3); }
+.btn-diff.hard.active { border-color: var(--neon-red); color: var(--neon-red); background: rgba(255, 51, 102, 0.1); box-shadow: 0 0 15px rgba(255, 51, 102, 0.3); }
+
+/* --- NEXT BUTTON --- */
+.btn-next {
+    background: linear-gradient(45deg, rgba(0, 240, 255, 0.1), rgba(176, 38, 255, 0.1));
+    border: 1px solid var(--neon-blue);
+    color: var(--text-main);
+    padding: 15px;
+    border-radius: 12px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-next:hover {
+    background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple));
+    color: #000;
+    box-shadow: 0 0 20px var(--neon-blue);
+}

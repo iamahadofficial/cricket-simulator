@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Clash - Main Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="glass-panel">
+        <div class="logo-symbol">⚡🏏</div>
+        <h1>MAIN MENU</h1>
+        
+        <div class="menu-btn-container">
+            <button class="menu-btn btn-quick" id="btnQuickMatch">Quick Match</button>
+            <button class="menu-btn btn-t20" id="btnT20" onclick="localStorage.removeItem('tourData'); localStorage.setItem('gameFormat', 'T20'); window.location.href='tournament.html'">T20 World Cup</button>
+            <button class="menu-btn btn-odi" id="btnODI" onclick="localStorage.removeItem('tourDataOdi'); localStorage.setItem('gameFormat', 'ODI'); window.location.href='tournamentodi.html'">ODI World Cup</button>
+            <button class="menu-btn btn-ipl" id="btnIPL" onclick="localStorage.removeItem('tourDataIpl'); localStorage.setItem('gameFormat', 'T20'); window.location.href='tournamentipl.html'">IPL Franchise</button>
+            <button class="menu-btn btn-stats" id="btnStats">Stats</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
